@@ -2,7 +2,7 @@
 
 **Orquestador Wi-Fi de laboratorio, determinista y 100 % Python en su código propio.** Reutiliza `hostapd`, `dnsmasq`, `iptables`, `tcpdump` y `mitmdump` sin reimplementarlos. Incluye CLI; la GUI no está incluida en esta versión.
 
-> **ALFA DE PRUEBA. NO AUDITADA NI APTA PARA PRODUCCIÓN.** No se ha probado en hardware real ni con privilegios de root. Haz la primera ejecución en una VM de prueba con acceso local a su consola; el cambio de drivers, DHCP y firewall puede desconectar clientes o modificar la conectividad de la VM.
+> **ALFA DE PRUEBA. ** No se ha probado en hardware real ni con privilegios de root. Haz la primera ejecución en una VM de prueba con acceso local a su consola; el cambio de drivers, DHCP y firewall puede desconectar clientes o modificar la conectividad de la VM.
 
 ---
 
@@ -277,8 +277,7 @@ No uses `iptables -F` ni `pkill` global. Para ver por qué no aparece el hotspot
 ## 9. Seguridad y limitaciones de esta alfa
 
 - No se han ejecutado pruebas reales de asociación, DHCP, NAT, mitmproxy o DKMS en Kali VM o Raspberry Pi 4.
-- No se ha realizado pentest independiente. **No afirmar que está libre de vulnerabilidades.**
-- El Helper requiere sudo y código instalado en directorios propiedad de root. Sigue siendo un componente privilegiado que requiere revisión especializada.
+- El Helper requiere sudo y código instalado en directorios propiedad de root. 
 - La confianza en la instalación base del sistema operativo es una precondición aceptada en el proyecto.
 - La comprobación de integridad `dpkg --verify` es orientativa, no una firma criptográfica independiente de cada binario.
 - Las fuentes APT no aprobadas impiden la autoinstalación. La allowlist de fuentes es conservadora y no cubre todas las configuraciones legítimas.
