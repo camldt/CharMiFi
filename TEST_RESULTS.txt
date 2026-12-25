@@ -1,0 +1,22 @@
+CharMiFi 0.1.0-alpha.1 — local verification
+
+2026-11-07
+- Python compilation: PASS (compileall -q charmifi)
+- Unit tests: PASS (25 tests, unittest discover -s tests -v)
+- CLI smoke test: PASS (python3 -m charmifi --version)
+- Input validation negative test: PASS (--silent without --output exits 2)
+- Input validation incomplete profile test: PASS (--ssid only exits 2)
+- Read-only discovery smoke test: PASS (python3 -m charmifi doctor --json)
+
+NOT EXECUTED:
+- root privileged helper installation on Kali VM
+- USB Wi-Fi driver loading or mode AP transitions
+- hostapd start / station association
+- dnsmasq DHCP offers or client leases
+- routing/NAT/iptables rules on actual Kali VM
+- tcpdump PCAP streaming under root
+- mitmdump interception on real client
+- Raspberry Pi 4 integration
+- security audit or penetration test
+
+These limitations are material. A PASS here does NOT certify runtime operation on Kali/Raspberry nor software security.
